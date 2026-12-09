@@ -30,6 +30,8 @@ Relevant Talks
 ======
 * **AMS Special Session: <em>Combinatorial and Positive Characteristic Techniques in Commutative Algebra</em>, NDSU 2026**
   * <em>On Zero-Dimensional Glicci Monomial Ideals</em> (Spring 2026)
+* **Purdue Commutative Algebra Seminar:**
+  * <em>Essential Deformations and the Watanabe-Yoshida Conjecture</em> (Fall 2026)
 * **Purdue Student Commutative Algebra Seminar:**
   * <em>Linkage and the Watanabe-Yoshida Conjecture</em> (Fall 2026)
   * <em>Licci and Glicci Monomial Ideals</em> (Fall 2025)
