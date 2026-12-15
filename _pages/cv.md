@@ -16,6 +16,8 @@ Education
 
 Publications and Preprints
 ======
+**Bounds for F-Invariants via Essential Deformations**. J. Castillo-Rey, **B. Mudrak**. (Available on arXiv).
+
 **On a Combinatorial Characterization of Abelian Group Actions**. C. Gull, A. Illidge, **B. Mudrak**, J. Park, S. Phagan. (Available on arXiv).
 
 **On Zero-Dimensional Glicci Monomial Ideals.** **B. Mudrak**. (Available on arXiv). 
